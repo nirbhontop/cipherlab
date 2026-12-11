@@ -1,6 +1,6 @@
 # Cipher Lab
 
-[https://nirbhontop.github.io/cipherlab/](https://cipherlab-ebon.vercel.app/)
+https://cipherlab-ebon.vercel.app/
 
 Type on the left. Instant output on the right. **Cipher Lab** is a zero-dependency, client-side encoding, radix conversion, classical cipher, and hashing workbench built in three files (`index.html`, `style.css`, and `app.js`). 
 
